@@ -1,0 +1,6 @@
+*
+!templates
+!templates/*
+!new-laravel-project.sh
+!README.md
+!.gitignore
